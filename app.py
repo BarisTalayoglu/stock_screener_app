@@ -19,6 +19,11 @@ from modules.otp_verification import OTPVerifier
 from dotenv import load_dotenv
 from nltk.sentiment import SentimentIntensityAnalyzer
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 load_dotenv()
 screener_to_retrieve_data = StockScreener(api_key=os.getenv("API_KEY"))
 app = Flask(__name__)

@@ -1,5 +1,10 @@
 from app import app as application  # Import your app
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 import nltk
 
 # Download vader_lexicon if not already downloaded
